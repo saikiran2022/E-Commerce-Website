@@ -1,0 +1,12 @@
+{
+    "name": "shopping-website-root",
+    "version": "1.0.0",
+    "description": "Root package.json to proxy commands to frontend_shopping_website",
+    "scripts": {
+        "dev": "npm run dev --prefix frontend_shopping_website",
+        "start": "npm run dev --prefix frontend_shopping_website",
+        "build": "npm run build --prefix frontend_shopping_website",
+        "lint": "npm run lint --prefix frontend_shopping_website",
+        "preview": "npm run preview --prefix frontend_shopping_website"
+    }
+}
